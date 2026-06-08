@@ -1,0 +1,15 @@
+{
+  "name": "rail-thermal-breaks",
+  "version": "1.0.0",
+  "description": "Detect thermal break coordinates for continuous rail segments.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
